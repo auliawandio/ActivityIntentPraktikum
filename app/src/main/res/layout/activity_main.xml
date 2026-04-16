@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Judul -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Praktikum Activity dan Intent"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Nama -->
+    <EditText
+        android:id="@+id/etNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan nama Anda"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Umur -->
+    <EditText
+        android:id="@+id/etUmur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan umur"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Status -->
+    <EditText
+        android:id="@+id/etStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Status (Mahasiswa/Dosen)"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Tombol pindah -->
+    <Button
+        android:id="@+id/btnLanjut"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lanjut ke Halaman 2"/>
+
+    <!-- Tombol buka web -->
+    <Button
+        android:id="@+id/btnBukaWeb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Buka Website"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>
